@@ -1,0 +1,22 @@
+# Build & distribution outputs
+dist/
+build/
+*.dmg
+*.zip
+*.app/
+
+# Personal data & runtime files (NEVER commit)
+*.vcf
+contactos_macos.json
+mensajes_db.json
+settings.json
+adjuntos/
+*.log
+
+# Python & macOS junk
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+._*
